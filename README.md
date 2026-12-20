@@ -45,6 +45,14 @@ python3 nxss.py -u https://target.tld -c "session=abc" -H "X-Forwarded-For: 127.
 | `--proxy` | e.g. `http://127.0.0.1:8080` for Burp |
 | `--verify` | check TLS certs. off by default because half the targets use self-signed |
 | `--user-agent` | override UA |
+| `-p, --payloads` | Input JSON file with payloads, default - payloads.json |
+
+## JSON Input format 
+```json 
+{
+    "key":"payloads"
+}
+```
 
 ## How it decides
 
